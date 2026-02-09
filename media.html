@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(3 , 1fr);
+            gap: 10px;
+        }
+        .food img{
+            width: 100%;
+            /* border: 1px solid red; */
+            justify-content: center;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            
+            width: 50%;
+            margin: 0 auto;
+            
+        }        
+        .container img{
+            justify-content: center;
+        }
+        .food{
+           height: 700px; 
+           border: 1px solid seagreen;
+           
+        }
+        .imgg{
+            position: relative;
+            /* left: 50%; */
+            margin: 0 auto;
+            
+            
+            
+        }
+        .pp{
+            background-color: burlywood;
+            text-align: center;
+            border-radius: 10px;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+        @media screen and (max-width:576px) {
+            .container{
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+           @media screen and (min-width:576px) and (max-width:992Px) {
+            .container{
+                grid-template-columns: repeat(2 , 1fr);
+            }   
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- .container>.food*12>img+h2{Foods - $}+p{price: \$$00}+p>lorem -->
+     <div class="container">
+        <div class="food">
+            <img class="imgg" src="img/deliciously-grilled-chicken-meal-with-aromatic-spices-generative-ai-creation_561855-14350.avif" alt="">
+            <h2>Foods - 1</h2>
+            <p>price: $100</p>
+            <p class="pp">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugiat obcaecati, laudantium facere necessitatibus vero perferendis corporis ratione odit impedit eveniet repudiandae expedita velit eos neque provident quo aut, nihil at!</p>
+        </div>
+        <div class="food">
+            <img src="img/deliciously-grilled-chicken-meal-with-aromatic-spices-generative-ai-creation_561855-14350.avif" alt="">
+            <h2>Foods - 2</h2>
+            <p>price: $200</p>
+            <p>Vitae aliquid odio soluta deserunt? Rerum soluta autem voluptatum accusantium a exercitationem, ipsum ab unde numquam ad consectetur quibusdam sequi facilis ullam excepturi? Earum, in dicta dolore sapiente cupiditate temporibus?</p>
+        </div>
+        <div class="food">
+            <img src="img/deliciously-grilled-chicken-meal-with-aromatic-spices-generative-ai-creation_561855-14350.avif" alt="">
+            <h2>Foods - 3</h2>
+            <p>price: $300</p>
+            <p>Dicta animi iure, ipsa vero eum eaque nemo inventore, voluptates, omnis sed repudiandae nisi architecto nesciunt officia officiis aliquam voluptate culpa cumque? Dolorum nobis atque ab, eaque magnam eligendi provident.</p>
+        </div>
+        <div class="food">
+            <img src="img/deliciously-grilled-chicken-meal-with-aromatic-spices-generative-ai-creation_561855-14350.avif" alt="">
+            <h2>Foods - 4</h2>
+            <p>price: $400</p>
+            <p>Molestias blanditiis suscipit ducimus amet natus alias cumque iure quidem nam neque. Excepturi minima perferendis sint veritatis officia magnam quidem totam eum facere iste veniam odio id at, consectetur eos.</p>
+        </div>
+        <div class="food">
+            <img src="img/deliciously-grilled-chicken-meal-with-aromatic-spices-generative-ai-creation_561855-14350.avif" alt="">
+            <h2>Foods - 5</h2>
+            <p>price: $500</p>
+            <p>Fugiat aliquid ea officiis, doloribus corporis odio incidunt labore eaque sequi obcaecati? Iure illum esse officiis? Dolorem, minus odit repellat iure porro vero maiores enim harum commodi hic laboriosam. Accusamus.</p>
+        </div>
+        <div class="food">
+            <img src="img/deliciously-grilled-chicken-meal-with-aromatic-spices-generative-ai-creation_561855-14350.avif" alt="">
+            <h2>Foods - 6</h2>
+            <p>price: $600</p>
+            <p>Similique quisquam dolores qui dolor, eligendi deserunt eius eveniet, quod expedita officia adipisci, eaque fuga. Libero, placeat voluptatibus. Quos numquam consequuntur molestias sequi. Nostrum recusandae odit saepe fuga nam facilis?</p>
+        </div>
+        <div class="food">
+            <img src="img/deliciously-grilled-chicken-meal-with-aromatic-spices-generative-ai-creation_561855-14350.avif" alt="">
+            <h2>Foods - 7</h2>
+            <p>price: $700</p>
+            <p>Nihil ducimus nam aspernatur praesentium laborum est soluta exercitationem vitae inventore ratione earum tenetur natus porro sit, fugit ipsum voluptates quam! Dicta dolorem adipisci nihil aliquid at assumenda voluptate consequatur.</p>
+        </div>
+        <div class="food">
+            <img src="" alt="">
+            <h2>Foods - 8</h2>
+            <p>price: $800</p>
+            <p>Eligendi dolores dignissimos sunt rerum ducimus! Fugiat assumenda praesentium nulla vel at deleniti nobis delectus hic recusandae, necessitatibus facere nesciunt pariatur accusamus, totam libero sequi eum! Soluta ratione ducimus veniam!</p>
+        </div>
+        <div class="food">
+            <img src="" alt="">
+            <h2>Foods - 9</h2>
+            <p>price: $900</p>
+            <p>Neque officia minima labore repellendus. Molestias sed doloremque necessitatibus hic voluptates velit. Officiis maiores quo vero asperiores amet obcaecati natus, sint, suscipit adipisci, quae est quaerat sapiente quisquam voluptas quibusdam?</p>
+        </div>
+        <div class="food">
+            <img src="" alt="">
+            <h2>Foods - 10</h2>
+            <p>price: $1000</p>
+            <p>Voluptatem asperiores, consectetur vero blanditiis non voluptas aliquam illum consequatur vitae provident omnis voluptates nostrum ipsam nobis obcaecati amet quibusdam porro numquam rerum, est dolorum! Error iure rem architecto perferendis!</p>
+        </div>
+        <div class="food">
+            <img src="" alt="">
+            <h2>Foods - 11</h2>
+            <p>price: $1100</p>
+            <p>Saepe ipsam assumenda molestias, inventore quasi ut praesentium voluptatum, nobis iusto vero vitae itaque tenetur, repudiandae qui adipisci quae? Iusto in perferendis ad labore minima libero molestiae, deserunt modi vero.</p>
+        </div>
+        <div class="food">
+            <img src="" alt="">
+            <h2>Foods - 12</h2>
+            <p>price: $1200</p>
+            <p>Modi delectus ratione non numquam iste eos neque incidunt tempore quasi, harum, doloremque fugiat! Sapiente, voluptate dolorem sed excepturi sunt illo debitis ea consectetur sit laboriosam veritatis at saepe necessitatibus.</p>
+        </div>
+     </div>
+</body>
+</html>
